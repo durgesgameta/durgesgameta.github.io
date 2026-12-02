@@ -1,0 +1,36 @@
+# Newest first. `text` supports inline HTML.
+# The home page shows the first 8 items; the rest appear under "Older news".
+- date: "Dec 2026"
+  text: 'New blog post: <a href="/blog/2026/mamba-explained/">Mamba Explained: From State Space Equations to the Actual Architecture</a>.'
+- date: "Nov 2026"
+  text: '<strong>Adhyay AI</strong> selected for the <strong>GENESIS Entrepreneur-in-Residence (EiR) programme</strong> of MeitY Startup Hub, Government of India, with a grant of <strong>₹10 lakh</strong>. Incubated at IIT Mandi Catalyst.'
+- date: "Oct 2026"
+  text: 'Submitted my <strong>PhD thesis</strong>, <em>Human Olfaction: Bridging Molecules, Brain, and Perception</em>, at IIT Mandi, after presenting the synopsis seminar on 14 October.'
+- date: "Sep 2026"
+  text: '<em>A3M-CIR</em>, our self-supervised framework for robust infrared spectral analysis, published in <strong>Analytical Chemistry</strong> (ACS).'
+- date: "Jul 2026"
+  text: '<em>PCSA-UNet</em> for fetal R-peak detection published in <strong>IEEE Transactions on Instrumentation and Measurement</strong>.'
+- date: "Jul 2026"
+  text: 'BioFASTNet, our AI model for infrared-spectra-based disease diagnosis, featured in <em>The Tribune</em> and <em>Amar Ujala</em>. <a href="/media/">See media</a>.'
+- date: "Apr 2026"
+  text: '<em>PERFECG-Net</em>, a lightweight fetal ECG R-peak detector, published in <strong>IEEE Transactions on Instrumentation and Measurement</strong>.'
+- date: "Mar 2026"
+  text: '<em>BioFASTNet</em> published in <strong>IEEE Transactions on Instrumentation and Measurement</strong>. Our change-detection paper <em>GRAD-Former</em> is out on arXiv.'
+- date: "Jan 2026"
+  text: 'Our paper with the Kolhapur District Collector, <em>AI-Enabled Crowd and Traffic Management for Mass Gatherings in Kolhapur</em>, published in <strong>The Administrator</strong>, the journal of LBSNAA.'
+- date: "Dec 2025"
+  text: '<em>TongueSight</em>, AI-powered tongue analysis for traditional medicine diagnostics, presented at <strong>ACM ICVGIP 2025</strong>.'
+- date: "Oct 2025"
+  text: 'Received official appreciation from the <strong>District Administration, Kolhapur</strong> for deploying an AI-based crowd monitoring system during Navratri at Shri Mahalaxmi Temple. <a href="/media/">See media</a>.'
+- date: "Oct 2025"
+  text: '<em>CIRSNet</em> published in <strong>IEEE Transactions on Instrumentation and Measurement</strong>.'
+- date: "May 2025"
+  text: '<em>Odor Classification: Exploring Feature Performance and Imbalanced Data Learning Techniques</em> published in <strong>PLOS ONE</strong>.'
+- date: "Jun 2024"
+  text: 'Presented EEG feature-fusion work for emotion classification at <strong>IEEE ICCCNT 2024</strong>.'
+- date: "2024"
+  text: '<em>Predicting Odor from Vibrational Spectra: A Data-Driven Approach</em> published in <strong>Scientific Reports</strong> (Nature).'
+- date: "Jul 2023"
+  text: 'Presented our study on mantra meditation in 360° virtual reality at <strong>ACM PETRA 2023</strong>, Corfu, Greece.'
+- date: "2023"
+  text: '<strong>Best Paper Award</strong> at IEEE ICBSII 2023 for emotion detection from audio signals.'

@@ -1,0 +1,165 @@
+---
+title: Research
+permalink: /research/
+lead: I build AI that works under real-world constraints on compute, data and interpretability, and I try to carry it all the way to deployment.
+---
+
+<section class="card theme">
+  <div class="theme-side">
+    <svg class="theme-icon" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="56" fill="#fff" stroke="#e5dfd2" stroke-width="2"/>
+      <path d="M14 64h18l6-14 8 34 10-52 8 44 6-12h36" fill="none" stroke="#1e3a5f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M60 22c-6-8-20-6-20 6 0 10 20 20 20 20s20-10 20-20c0-12-14-14-20-6z" fill="#b8892b" opacity=".85"/>
+    </svg>
+    <h2>Physiological Signal AI</h2>
+    <ul>
+      <li>Fetal &amp; adult ECG</li>
+      <li>EEG: epilepsy, sleep, emotion</li>
+      <li>Brain–computer interfaces</li>
+    </ul>
+  </div>
+  <div class="theme-main">
+    <p>Lightweight, physiology-aware deep learning for biomedical signals, with networks that build domain knowledge (periodicity, lead structure, sparsity) into the model instead of relying on scale alone.</p>
+    <div class="subgrid">
+      <div class="sub">
+        <h3>Cardiac signals</h3>
+        <ul>
+          <li>Fetal ECG R-peak detection: PERFECG-Net, PCSA-UNet (IEEE TIM)</li>
+          <li>Variable-lead ECG representation learning: PULSE</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <h3>Brain signals</h3>
+        <ul>
+          <li>Point-of-care epilepsy detection: LightEpiNet</li>
+          <li>Single-channel EEG sleep staging: SleepDyn</li>
+          <li>EEG emotion recognition and motor imagery</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <h3>Human–computer interaction</h3>
+        <ul>
+          <li>Mantra meditation in 360° virtual reality (ACM PETRA)</li>
+          <li>Emotion detection from audio (Best Paper, ICBSII)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="card theme">
+  <div class="theme-side">
+    <svg class="theme-icon" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="56" fill="#fff" stroke="#e5dfd2" stroke-width="2"/>
+      <path d="M16 80c8 0 8-30 16-30s8 22 14 22 6-40 14-40 8 50 14 50 8-28 14-28 8 26 16 26" fill="none" stroke="#1e3a5f" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="44" cy="30" r="6" fill="#b8892b"/><circle cx="60" cy="22" r="4" fill="#b8892b" opacity=".7"/><circle cx="74" cy="32" r="5" fill="#b8892b" opacity=".85"/>
+    </svg>
+    <h2>Computational Olfaction &amp; Spectral AI</h2>
+    <ul>
+      <li>Digital smell</li>
+      <li>Infrared / FTIR spectra</li>
+      <li>Multimodal learning</li>
+    </ul>
+  </div>
+  <div class="theme-main">
+    <p>Can a machine predict how a molecule smells? My PhD explores the modalities and methods needed to model human odour perception, combining olfactory EEG, vibrational spectra and molecular representations. The same spectral models carry over to biomedical diagnostics. This work forms my PhD thesis, <em>Human Olfaction: Bridging Molecules, Brain, and Perception</em> (submitted October 2026).</p>
+    <div class="subgrid">
+      <div class="sub">
+        <h3>Odour perception</h3>
+        <ul>
+          <li>Predicting odour from vibrational spectra (Scientific Reports)</li>
+          <li>Odour classification with imbalanced data (PLOS ONE)</li>
+          <li>Multimodal odour prediction from olfactory EEG</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <h3>Spectral foundation models</h3>
+        <ul>
+          <li>BioFASTNet: transformer for FTIR spectra (IEEE TIM), featured in the press</li>
+          <li>CIRSNet: lightweight chemometric network (IEEE TIM)</li>
+          <li>A3M-CIR: self-supervised framework for robust IR spectra (Analytical Chemistry)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="card theme">
+  <div class="theme-side">
+    <svg class="theme-icon" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="56" fill="#fff" stroke="#e5dfd2" stroke-width="2"/>
+      <rect x="36" y="36" width="48" height="48" rx="6" fill="none" stroke="#1e3a5f" stroke-width="4"/>
+      <rect x="48" y="48" width="24" height="24" rx="3" fill="#b8892b"/>
+      <path d="M46 36V26M60 36V26M74 36V26M46 94V84M60 94V84M74 94V84M36 46H26M36 60H26M36 74H26M94 46H84M94 60H84M94 74H84" stroke="#1e3a5f" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <h2>Edge &amp; Lightweight AI</h2>
+    <ul>
+      <li>TinyML on ESP32</li>
+      <li>NVIDIA Jetson</li>
+      <li>INT8 quantisation</li>
+    </ul>
+  </div>
+  <div class="theme-main">
+    <p>Many places that need AI the most, such as rural clinics, wearables and field deployments, cannot rely on large GPUs or constant connectivity. I design compact models and deploy them on microcontrollers and embedded GPUs without giving up clinically meaningful accuracy.</p>
+    <div class="subgrid">
+      <div class="sub">
+        <h3>Efficient architectures</h3>
+        <ul>
+          <li>Lightweight networks for ECG, EEG and spectra</li>
+          <li>Physiology-informed sparsity and attention</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <h3>On-device deployment</h3>
+        <ul>
+          <li>Microcontroller-scale inference (ESP32)</li>
+          <li>Real-time video analytics on Jetson-class hardware</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="card theme">
+  <div class="theme-side">
+    <svg class="theme-icon" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="56" fill="#fff" stroke="#e5dfd2" stroke-width="2"/>
+      <path d="M30 86V56l30-22 30 22v30" fill="none" stroke="#1e3a5f" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="46" cy="72" r="5" fill="#b8892b"/><circle cx="60" cy="66" r="5" fill="#b8892b"/><circle cx="74" cy="72" r="5" fill="#b8892b"/>
+      <path d="M38 86c2-7 14-7 16 0M52 86c2-9 14-9 16 0M66 86c2-7 14-7 16 0" fill="none" stroke="#b8892b" stroke-width="3"/>
+    </svg>
+    <h2>Translational AI for Society</h2>
+    <ul>
+      <li>Public safety &amp; governance</li>
+      <li>Healthcare diagnostics</li>
+      <li>AI for education</li>
+    </ul>
+  </div>
+  <div class="theme-main">
+    <p>Research matters most when it changes how things work on the ground. I lead AI systems built for district administrations, government and enterprise clients, and schools, and I document what it takes to get them adopted.</p>
+    <div class="subgrid">
+      <div class="sub">
+        <h3>Crowd &amp; traffic management</h3>
+        <ul>
+          <li>AI video analytics on existing CCTV for Navratri (Mahalaxmi Temple) and the Jyotiba Yatra, Kolhapur</li>
+          <li>Paper with the District Collector in LBSNAA's <em>The Administrator</em></li>
+          <li>Official appreciation from the District Administration</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <h3>Healthcare &amp; traditional medicine</h3>
+        <ul>
+          <li>TongueSight: AI tongue analysis for traditional diagnostics (ICVGIP)</li>
+          <li>Spectra-based disease screening (BioFASTNet)</li>
+        </ul>
+      </div>
+      <div class="sub">
+        <h3>Education</h3>
+        <ul>
+          <li>Adhyay AI: lesson plans, quizzes and classroom material from any NCERT chapter</li>
+          <li>Supported by MeitY's GENESIS EiR programme</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

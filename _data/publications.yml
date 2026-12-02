@@ -1,0 +1,123 @@
+# Every title links to the Google Scholar profile (site.scholar_url).
+# "D. Ameta" / "Durgesh Ameta" is highlighted automatically.
+# Fields: title, authors, venue, year, published, metrics, status, award, tag, image, image_alt
+
+journals:
+  - title: "A3M-CIR: An Attention-Aware Adversarial Masking Based Self-Supervised Chemometric Framework for Robust Infrared Spectral Analysis"
+    authors: "D. Ameta, A. Kumar, T. Saini, L. Behera"
+    venue: "Analytical Chemistry (ACS), vol. 98, no. 38, pp. 27950–27963"
+    year: 2026
+    published: "Sep 14, 2026"
+    metrics: "SCI Q1 · IF 7.8"
+    image: /assets/img/pubs/analchem-a3m-cir.jpg
+    image_alt: "A3M-CIR: self-supervised pre-training with attention-aware adversarial masking of IR spectra, then fine-tuning and linear probing"
+  - title: "PCSA-UNet: A U-Net with Physiologically Constrained Sparse Attention for Fetal R-Peak Detection"
+    authors: "D. Ameta, Y. Thopte, S. Somasundaram, M. Ameta, A. Shukla"
+    venue: "IEEE Transactions on Instrumentation and Measurement, vol. 75, art. 2515714"
+    year: 2026
+    published: "Jul 17, 2026"
+    metrics: "SCI Q1 · IF 7.0"
+  - title: "PERFECG-Net: A Lightweight Periodicity-Focused Fetal ECG R-Peak Detection Network"
+    authors: "D. Ameta, S. Somasundaram, S. Srivarshini, A. Shukla"
+    venue: "IEEE Transactions on Instrumentation and Measurement, vol. 75, art. 2509811"
+    year: 2026
+    published: "Apr 13, 2026"
+    metrics: "SCI Q1 · IF 7.0"
+  - title: "Biomedical Fragmented Attention Spectral Transformer Network for Infrared Spectra Analysis"
+    authors: "D. Ameta, H. Sharma, P. Hambarde, L. Behera"
+    venue: "IEEE Transactions on Instrumentation and Measurement, vol. 75, art. 2508712"
+    year: 2026
+    published: "Mar 30, 2026"
+    metrics: "SCI Q1 · IF 7.0"
+    tag: "In the press"
+    image: /assets/img/pubs/tim-biofastnet.jpg
+    image_alt: "BioFASTNet architecture: pooling, multiresolution convolutional feature extractor (MCFE), fragment-wise attention module (FAM) and dense layers"
+  - title: "AI-Enabled Crowd and Traffic Management for Mass Gatherings in Kolhapur"
+    authors: "Amol Yedge, Prasad Sankpal, Durgesh Ameta"
+    venue: "The Administrator, Lal Bahadur Shastri National Academy of Administration (LBSNAA), vol. 65, no. 1, pp. 1–24"
+    year: 2026
+    published: "Jan 2026"
+    tag: "Policy & Governance"
+  - title: "CIRSNet: A Lightweight Chemometric Infrared Spectral Network for Spectral Analysis"
+    authors: "D. Ameta, H. Sharma, P. Hambarde, L. Behera"
+    venue: "IEEE Transactions on Instrumentation and Measurement, vol. 74, art. 2548110"
+    year: 2025
+    published: "Oct 6, 2025"
+    metrics: "SCI Q1 · IF 7.0"
+    image: /assets/img/pubs/tim-cirsnet.jpg
+    image_alt: "CIRSNet architecture: convolution and max-pooling blocks with spectral spatial attention (SSA), followed by dense and dropout layers"
+  - title: "Odor Classification: Exploring Feature Performance and Imbalanced Data Learning Techniques"
+    authors: "D. Ameta, S. Kumar, R. Mishra, L. Behera, A. Chakraborty, T. Sandhan"
+    venue: "PLOS ONE, vol. 20, no. 5, e0322514"
+    year: 2025
+    published: "May 28, 2025"
+    metrics: "SCI Q1 · IF 3.3"
+    image: /assets/img/pubs/plosone-odor-classification.jpg
+    image_alt: "SHAP summary plot showing which IR spectral features drive the prediction of the fruity odor class"
+  - title: "Predicting Odor from Vibrational Spectra: A Data-Driven Approach"
+    authors: "D. Ameta, L. Behera, A. Chakraborty, T. Sandhan"
+    venue: "Scientific Reports (Nature), vol. 14, 20321"
+    year: 2024
+    metrics: "SCI Q1 · IF 4.8"
+    image: /assets/img/pubs/scirep-odor-vibrational-spectra.jpg
+    image_alt: "Pipeline converting a molecule's IR spectrum into image representations (polar, Gramian and Markov transition fields) fed to a CNN"
+
+conferences:
+  - title: "TongueSight: AI-Powered Tongue Analysis for Digitizing Traditional Medicine Diagnostics"
+    authors: "V. Sharma, J. P. Sahoo, A. Shukla, D. Ameta, J. Shorey, S. Reddy, P. P. Shewale, S. Sharma"
+    venue: "ACM ICVGIP 2025, Mandi, India"
+    year: 2025
+    published: "Dec 2025"
+  - title: "Comparative Evaluation of EEG Feature Fusion Techniques for Emotion Classification"
+    authors: "D. Ameta, A. Gupta, H. D. Singh, D. Uzir, R. Kothari, R. S. C. Bose, H. Singh, L. Behera"
+    venue: "IEEE ICCCNT 2024, IIT Mandi, India"
+    year: 2024
+    published: "Jun 2024"
+  - title: "Evaluating the Effectiveness of Mantra Meditation in a 360° Virtual Reality Environment"
+    authors: "D. Ameta, Ankita, P. Kumar, L. Behera, V. Dutt"
+    venue: "ACM PETRA 2023, Corfu, Greece"
+    year: 2023
+    published: "Jul 2023"
+  - title: "Statistical and Deep Convolutional Feature Fusion for Emotion Detection from Audio Signal"
+    authors: "D. Ameta, V. Gupta, R. P. Sathian, L. Behera, T. Sandhan"
+    venue: "IEEE ICBSII 2023"
+    year: 2023
+    award: "Best Paper Award"
+  - title: "Active Feedback using Riemannian Features for Motor Imagery Classification"
+    authors: "V. Gupta, R. Mittal, D. Ameta, L. Behera, T. Sandhan"
+    venue: "IEEE ICBSII 2023"
+    year: 2023
+
+under_review:
+  - title: "Multimodal Odor Perception Prediction Using Olfactory EEG and Physicochemical Features of Odorants"
+    authors: "D. Ameta, L. Singh, J. Beuria, L. Behera"
+    venue: "IEEE Transactions on Human-Machine Systems (under review); preprint on ChemRxiv"
+    image: /assets/img/pubs/thms-multimodal-olfactory-eeg.jpg
+    image_alt: "Graphical abstract: odorant fingerprint features and vibrational spectra combined with topological features of olfactory EEG for multimodal odor classification"
+  - title: "GRAD-Former: Gated Robust Attention-based Differential Transformer for Change Detection"
+    authors: "D. Ameta, U. Mishra, P. Hambarde, A. Shukla"
+    venue: "arXiv:2603.01161"
+    year: 2026
+  - title: "PULSE: Physiology-Anchored Set Encoding for Variable-Lead ECG Representation Learning"
+    authors: "A. Kumar, D. Ameta"
+    venue: "ICLR 2027"
+  - title: "SleepDyn: Causal Predict–Correct Latent Dynamics for Lightweight Single-Channel EEG Sleep Staging"
+    authors: "R. Rai, D. Ameta"
+    venue: "ICASSP 2027"
+  - title: "LightEpiNet: A Lightweight Physiologically Inspired Network for Point-of-Care EEG-Based Epilepsy Detection"
+    authors: "D. Ameta, et al."
+    venue: "Journal submission"
+
+patents:
+  - title: "AI-Powered GPU Accelerated Venue Management System for Real-Time Human and Vehicular Traffic Monitoring"
+    authors: "D. Ameta, A. Shukla, J. A. George"
+    venue: "Indian Patent Application No. 202611007264"
+    status: "Hearing scheduled"
+  - title: "AI-Driven Multi-Band Resilient Communication and Navigation System and Method with Adaptive Security for Autonomous Platforms"
+    authors: "D. Ameta, A. Shukla, J. V. Karunamurthy, V. V. Krishnakanth"
+    venue: "Indian Patent Application No. 202611078910, filed June 2026"
+    status: "Awaiting publication"
+  - title: "AI-Powered Multi-Modal Workspace Monitoring System and Method with Adaptive Identification and Context-Aware Video Analytics"
+    authors: "D. Ameta, A. Shukla, J. A. George"
+    venue: "Indian Patent Application No. 202611078751, filed June 2026"
+    status: "Awaiting publication"

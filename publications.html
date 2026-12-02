@@ -1,0 +1,56 @@
+---
+title: Publications
+permalink: /publications/
+lead: Journal papers, conference papers and patents. Paper titles link to my Google Scholar profile.
+---
+{% assign pubs = site.data.publications %}
+
+<p class="pub-counts">
+  <a class="btn" href="#journals">Journals ({{ pubs.journals.size }})</a>
+  <a class="btn" href="#conferences">Conferences ({{ pubs.conferences.size }})</a>
+  <a class="btn" href="#under-review">Under review ({{ pubs.under_review.size }})</a>
+  <a class="btn" href="#patents">Patents ({{ pubs.patents.size }})</a>
+  <a class="btn btn-primary" href="{{ site.scholar_url }}" target="_blank" rel="noopener">Google Scholar ↗</a>
+</p>
+
+<section class="card" id="journals">
+  <h2>Journal Papers</h2>
+  <ol class="pub-list">
+    {% for p in pubs.journals %}
+      {% assign n = pubs.journals.size | minus: forloop.index0 %}
+      {% capture pid %}J{{ n }}{% endcapture %}
+      {% include pub.html p=p id=pid %}
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="card" id="conferences">
+  <h2>Conference Papers</h2>
+  <ol class="pub-list">
+    {% for p in pubs.conferences %}
+      {% assign n = pubs.conferences.size | minus: forloop.index0 %}
+      {% capture pid %}C{{ n }}{% endcapture %}
+      {% include pub.html p=p id=pid %}
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="card" id="under-review">
+  <h2>Under Review</h2>
+  <ol class="pub-list">
+    {% for p in pubs.under_review %}
+      {% capture pid %}R{{ forloop.index }}{% endcapture %}
+      {% include pub.html p=p id=pid %}
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="card" id="patents">
+  <h2>Patents</h2>
+  <ol class="pub-list">
+    {% for p in pubs.patents %}
+      {% capture pid %}P{{ forloop.index }}{% endcapture %}
+      {% include pub.html p=p id=pid link=false %}
+    {% endfor %}
+  </ol>
+</section>

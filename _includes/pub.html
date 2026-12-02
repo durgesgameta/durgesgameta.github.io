@@ -1,0 +1,26 @@
+{% assign p = include.p %}
+{% assign authors = p.authors | replace: 'Durgesh Ameta', '<strong>Durgesh Ameta</strong>' | replace: 'D. Ameta', '<strong>D. Ameta</strong>' %}
+<li class="pub{% if p.image %} has-fig{% endif %}">
+  <span class="pub-id">{{ include.id }}</span>
+  {% if p.image %}
+  <img class="pub-fig zoom" src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title }}" loading="lazy">
+  {% endif %}
+  <div class="pub-body">
+    {% if include.link == false %}
+      <span class="pub-title">{{ p.title }}</span>
+    {% else %}
+      <a class="pub-title" href="{{ site.scholar_url }}" target="_blank" rel="noopener">{{ p.title }}</a>
+    {% endif %}
+    <span class="pub-authors">{{ authors }}</span>
+    <span class="pub-venue"><em>{{ p.venue }}</em>{% if p.year %}, {{ p.year }}{% endif %}</span>
+    {% if p.metrics or p.award or p.tag or p.status or p.published %}
+    <span class="pub-badges">
+      {% if p.tag %}<span class="badge badge-accent">{{ p.tag }}</span>{% endif %}
+      {% if p.award %}<span class="badge badge-gold">🏆 {{ p.award }}</span>{% endif %}
+      {% if p.metrics %}<span class="badge">{{ p.metrics }}</span>{% endif %}
+      {% if p.status %}<span class="badge badge-muted">{{ p.status }}</span>{% endif %}
+      {% if p.published %}<span class="badge badge-muted">{% if include.id contains 'C' %}Presented{% else %}Published{% endif %} {{ p.published }}</span>{% endif %}
+    </span>
+    {% endif %}
+  </div>
+</li>

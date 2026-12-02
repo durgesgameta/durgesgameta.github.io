@@ -1,0 +1,56 @@
+title: Durgesh Ameta
+description: >-
+  PhD Scholar at IIT Mandi working on translational AI, physiological signal
+  processing and edge AI. Founder of Adhyay AI.
+author: Durgesh Ameta
+url: "https://durgesgameta.github.io"
+baseurl: ""
+lang: en
+
+scholar_url: "https://scholar.google.com/citations?user=5Zo-9dsAAAAJ&hl=en"
+linkedin_url: "https://www.linkedin.com/in/durgesh-ameta"
+github_url: "https://github.com/durgesgameta"
+cv_path: "/assets/cv/Durgesh_Ameta_CV.pdf"
+email_primary: "durgesgameta@gmail.com"
+nav:
+  - { title: Home, url: / }
+  - { title: Research, url: /research/ }
+  - { title: Publications, url: /publications/ }
+  - { title: Experience, url: /experience/ }
+  - { title: Awards & Service, url: /awards/ }
+  - { title: Media, url: /media/ }
+  - { title: Blog, url: /blog/ }
+  - { title: Contact, url: /contact/ }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  hard_wrap: false
+  syntax_highlighter_opts:
+    disable: true
+
+permalink: /blog/:year/:title/
+timezone: Asia/Kolkata
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: /blog/feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - serve.sh
+  - vendor
+  - .jekyll-cache
