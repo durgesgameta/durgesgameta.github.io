@@ -1,0 +1,23 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Durgesh Ameta",
+  "url": "{{ site.url }}/",
+  "image": "{{ '/assets/img/profile.jpg' | absolute_url }}",
+  "jobTitle": "AI Researcher, PhD Scholar",
+  "description": "{{ site.description | strip | escape }}",
+  "email": "mailto:{{ site.email_primary }}",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Mandi" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Mandi" },
+    { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology (ISM) Dhanbad" }
+  ],
+  "worksFor": [
+    { "@type": "Organization", "name": "Adhyay AI" },
+    { "@type": "Organization", "name": "Simhatel Technologies" }
+  ],
+  "knowsAbout": ["Artificial intelligence", "Deep learning", "Physiological signal processing", "ECG", "EEG", "Computational olfaction", "Infrared spectroscopy", "Edge AI", "TinyML"],
+  "sameAs": [{% for l in site.social.links %}"{{ l }}"{% unless forloop.last %}, {% endunless %}{% endfor %}]
+}
+</script>

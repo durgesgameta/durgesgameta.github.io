@@ -1,8 +1,15 @@
 title: Durgesh Ameta
+tagline: "AI Researcher, PhD Scholar at IIT Mandi & Founder of Adhyay AI"
 description: >-
-  PhD Scholar at IIT Mandi working on translational AI, physiological signal
-  processing and edge AI. Founder of Adhyay AI.
+  Durgesh Ameta is an AI researcher and PhD scholar at IIT Mandi working on
+  physiological signal AI, computational olfaction and edge AI. Founder of Adhyay AI.
 author: Durgesh Ameta
+social:
+  name: Durgesh Ameta
+  links:
+    - "https://scholar.google.com/citations?user=5Zo-9dsAAAAJ"
+    - "https://www.linkedin.com/in/durgesh-ameta"
+    - "https://github.com/durgesgameta"
 url: "https://durgesgameta.github.io"
 baseurl: ""
 lang: en
