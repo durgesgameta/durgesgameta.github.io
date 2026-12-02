@@ -30,3 +30,36 @@
     if (e.target === box || e.target.classList.contains('lightbox-close')) box.close();
   });
 })();
+
+// Claps: one per reader (remembered in this browser)
+(function () {
+  var btn = document.querySelector('applause-button.clap');
+  if (!btn) return;
+  var key = 'clapped:' + btn.getAttribute('url');
+  var note = document.querySelector('.clap-note');
+  function markDone() {
+    btn.classList.add('clapped');
+    if (note) note.textContent = 'Thanks for the clap!';
+  }
+  try { if (localStorage.getItem(key)) markDone(); } catch (e) {}
+  btn.addEventListener('clapped', function () {
+    try { localStorage.setItem(key, '1'); } catch (e) {}
+    markDone();
+  });
+})();
+
+// Blog index: clap counts per post and in total
+(function () {
+  var items = document.querySelectorAll('[data-clap-url]');
+  var total = document.getElementById('clap-total');
+  if (!items.length || !total) return;
+  var api = 'https://applause.chabouis.fr/get-claps?url=';
+  Promise.all(Array.prototype.map.call(items, function (el) {
+    return fetch(api + el.getAttribute('data-clap-url'))
+      .then(function (r) { return r.text(); })
+      .then(function (t) { var n = Number(t) || 0; el.querySelector('.clap-n').textContent = n; return n; })
+      .catch(function () { return 0; });
+  })).then(function (ns) {
+    total.textContent = ns.reduce(function (a, b) { return a + b; }, 0).toLocaleString('en-IN');
+  });
+})();

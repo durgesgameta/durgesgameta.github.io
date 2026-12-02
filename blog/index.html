@@ -4,6 +4,11 @@ title: Blog
 permalink: /blog/
 lead: Notes and explainers on machine learning, signals and building AI that works in the real world.
 ---
+<div class="clap-summary card">
+  <span class="clap-icon" aria-hidden="true">👏</span>
+  <div><b id="clap-total">–</b><span>claps across {{ site.posts.size }} post{% if site.posts.size != 1 %}s{% endif %}</span></div>
+</div>
+
 <ul class="post-list">
   {% for post in site.posts %}
   <li class="card post-card">
@@ -16,6 +21,7 @@ lead: Notes and explainers on machine learning, signals and building AI that wor
       <p class="post-meta">
         {{ post.date | date: '%B %-d, %Y' }}
         {% for t in post.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+        {% assign cu = post.url | absolute_url | remove: 'https://' | remove: 'http://' %}<span class="post-claps" data-clap-url="{{ cu }}">👏 <span class="clap-n">–</span></span>
       </p>
     </div>
   </li>

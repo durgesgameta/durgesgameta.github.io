@@ -3,30 +3,23 @@ description: "Durgesh Ameta is an AI researcher and PhD scholar at IIT Mandi (TC
 layout: default
 title: Durgesh Ameta
 ---
-<div class="container">
+<div class="container container-wide">
   <div class="home-grid">
 
     <aside class="card profile">
-      <img class="profile-photo" src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Portrait of Durgesh Ameta" width="190" height="190">
+      <nav class="photo-links" aria-label="Profiles">
+        <a class="icon-btn icon-btn-primary" href="{{ site.cv_path | relative_url }}" target="_blank" rel="noopener" data-tip="CV" aria-label="Download CV (PDF)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg></a>
+        <a class="icon-btn" href="{{ site.scholar_url }}" target="_blank" rel="noopener" data-tip="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.82 9.36L12 16l6.82-3.64V16L12 19.5 5.18 16v-3.64z"/></svg></a>
+        <a class="icon-btn" href="{{ site.linkedin_url }}" target="_blank" rel="noopener" data-tip="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm7 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4v-11z"/></svg></a>
+        <a class="icon-btn" href="{{ site.github_url }}" target="_blank" rel="noopener" data-tip="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+      </nav>
+      <div class="photo-wrap">
+        <img class="profile-photo" src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Portrait of Durgesh Ameta" width="190" height="190">
+      </div>
       <h1>Durgesh Ameta</h1>
-      <p class="role">PhD Scholar (thesis submitted)<br>TCS Research Scholar</p>
-      <p class="affil">IKSMHA Centre, IIT Mandi<br>Himachal Pradesh, India</p>
+      <p class="role">PhD Scholar (thesis submitted)<br>TCS Research Scholar, IIT Mandi</p>
       <span class="founder">Founder, Adhyay AI</span>
 
-      <div class="profile-links">
-        <a class="btn btn-primary" href="{{ site.cv_path | relative_url }}" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>CV
-        </a>
-        <a class="btn" href="{{ site.scholar_url }}" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.82 9.36L12 16l6.82-3.64V16L12 19.5 5.18 16v-3.64z"/></svg>Scholar
-        </a>
-        <a class="btn" href="{{ site.linkedin_url }}" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm7 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4v-11z"/></svg>LinkedIn
-        </a>
-        <a class="btn" href="{{ site.github_url }}" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub
-        </a>
-      </div>
 
       <hr>
       <div class="interests">
@@ -52,35 +45,64 @@ title: Durgesh Ameta
       <section class="card bio">
         <p class="section-title">About</p>
         <p>I am a PhD scholar and <strong>TCS Research Scholar</strong> at the IKSMHA Centre, <strong>IIT Mandi</strong>. I work on time-series and image analysis, with a focus on physiological signals and <strong>translational, edge AI</strong>: taking methods out of the lab and into deployed systems that people actually use.</p>
-        <p>My research spans biomedical signal processing (EEG, ECG, HRV), molecular and infrared spectra, and image data. The models range from microcontroller-scale deployments (ESP32, Jetson) to foundation-model-based multimodal approaches. A central thread of my PhD is <strong>computational olfaction</strong>: modelling human odour perception from olfactory EEG, vibrational spectra and molecular representations. I submitted my thesis, <em>Human Olfaction: Bridging Molecules, Brain, and Perception</em>, in October 2026.</p>
+        <p>My research spans biomedical signal processing (EEG, ECG, HRV), <strong>computational olfaction</strong>, molecular and infrared spectra, and image data. The models range from microcontroller-scale deployments (ESP32, Jetson) to foundation-model-based multimodal approaches.</p>
         <p>Alongside research, I am <strong>VP of Technology at Simhatel Technologies</strong>, where I lead a 30-person AI &amp; software team whose products have generated ₹2.5+ crore in revenue from government and enterprise clients. I also founded <strong>Adhyay AI</strong>, an AI-powered learning platform for Indian schools, now incubated at IIT Mandi Catalyst under MeitY's GENESIS Entrepreneur-in-Residence programme.</p>
 
         <div class="highlights">
           <div class="stat"><b>7</b><span>SCI Q1 journal papers</span></div>
           <div class="stat"><b>{{ site.data.publications.conferences.size }}</b><span>Conference papers (IEEE &amp; ACM)</span></div>
           <div class="stat"><b>3</b><span>Indian patent applications</span></div>
-          <div class="stat"><b>₹10 L</b><span>GENESIS EiR startup grant (MeitY)</span></div>
         </div>
       </section>
 
-      <section class="card">
-        <p class="section-title">News</p>
-        <ul class="news">
-          {% for n in site.data.news limit:8 %}
-          <li><span class="date">{{ n.date }}</span><span>{{ n.text }}</span></li>
-          {% endfor %}
+      <section class="card glance">
+        <p class="section-title">Experience</p>
+        <ul>
+          <li>
+            <b>Founder &amp; Technical Lead</b>, Adhyay AI, India <span class="g-date">(2025 – Present)</span>
+            <span class="g-line">AI-powered personalised-learning platform for CBSE classrooms</span>
+            <span class="g-line">Programme: MeitY GENESIS Entrepreneur-in-Residence · Incubated at IIT Mandi Catalyst</span>
+          </li>
+          <li>
+            <b>Vice President – Technology</b>, Simhatel Technologies, India <span class="g-date">(2024 – Present)</span>
+            <span class="g-line">Lead a 30-person AI &amp; software team · Products generated ₹2.5+ crore in revenue</span>
+            <span class="g-line">Products: Video Analytics Suite, Smart Learning Platform</span>
+            <span class="g-line">Deployment: AI crowd &amp; traffic management for Kolhapur District Administration · Paper in <em>The Administrator</em> (LBSNAA, 2026)</span>
+          </li>
+          <li>
+            <b>Teaching Assistant</b>, IIT Mandi, India <span class="g-date">(2022 – 2026)</span>
+            <span class="g-line">Courses: IK504 (35+ students), IC181 (180+ students) · Mentored 15+ B.Tech. students</span>
+          </li>
+          <li>
+            <b>Senior Data Science Consultant</b>, DeepAlgorithms <span class="g-date">(2024)</span>
+            <span class="g-line">Mobile behavioural-biometrics product for cybersecurity</span>
+          </li>
+          <li>
+            <b>Research Associate</b>, Bhaktivedanta Research Centre, Kolkata <span class="g-date">(2020 – 2022)</span>
+            <span class="g-line">Research Area: EEG modelling with algebraic topology, cognitive-experiment classification</span>
+          </li>
+          <li>
+            <b>Software &amp; ML Engineer</b>, Abzooba, Delhivery, Zemoso Labs <span class="g-date">(2018 – 2020)</span>
+            <span class="g-line">Recommendation systems, chatbots, warehouse and search backends</span>
+          </li>
         </ul>
-        {% if site.data.news.size > 8 %}
-        <details class="news-more">
-          <summary>Older news</summary>
-          <ul class="news">
-            {% for n in site.data.news offset:8 %}
-            <li><span class="date">{{ n.date }}</span><span>{{ n.text }}</span></li>
-            {% endfor %}
-          </ul>
-        </details>
-        {% endif %}
+        <p><a href="{{ '/experience/' | relative_url }}">Full experience →</a></p>
+
+        <p class="section-title" style="margin-top:22px">Education</p>
+        <ul>
+          <li>
+            <b>Ph.D.</b>, Computer Science / AI, IIT Mandi, India <span class="g-date">(2022 – 2026, thesis submitted)</span>
+            <span class="g-line">Thesis: <em>Human Olfaction: Bridging Molecules, Brain, and Perception</em></span>
+            <span class="g-line">TCS Research Scholar</span>
+            <span class="g-line">Research Area: Physiological signal AI, computational olfaction, spectral AI, edge AI</span>
+            <span class="g-line">Publications: A3M-CIR (Analytical Chemistry), PCSA-UNet, PERFECG-Net, BioFASTNet, CIRSNet (IEEE TIM), PLOS ONE, Scientific Reports</span>
+          </li>
+          <li>
+            <b>B.Tech. (Honours)</b>, Computer Science &amp; Engineering, IIT (ISM) Dhanbad, India <span class="g-date">(2018)</span>
+          </li>
+        </ul>
       </section>
+
 
       {% if site.posts.size > 0 %}
       <section class="card">
@@ -93,6 +115,25 @@ title: Durgesh Ameta
       </section>
       {% endif %}
     </div>
+
+    <aside class="card news-col">
+      <p class="section-title">News</p>
+      <ul class="news">
+        {% for n in site.data.news limit:8 %}
+        <li><span class="date">{{ n.date }}</span><span>{{ n.text }}</span></li>
+        {% endfor %}
+      </ul>
+      {% if site.data.news.size > 8 %}
+      <details class="news-more">
+        <summary>Older news</summary>
+        <ul class="news">
+          {% for n in site.data.news offset:8 %}
+          <li><span class="date">{{ n.date }}</span><span>{{ n.text }}</span></li>
+          {% endfor %}
+        </ul>
+      </details>
+      {% endif %}
+    </aside>
 
   </div>
 </div>
