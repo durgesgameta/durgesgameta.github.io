@@ -2,6 +2,8 @@
 # The home page shows the first 8 items; the rest appear under "Older news".
 - date: "Dec 2026"
   text: 'New blog post: <a href="/blog/2026/mamba-explained/">Mamba Explained: From State Space Equations to the Actual Architecture</a>.'
+- date: "Dec 2026"
+  text: '<strong>Adhyay AI</strong> awarded a <strong>₹15.1 lakh AMEX CSR Grant</strong> by IIT Mandi Catalyst (American Express Corporate Social Responsibility programme).'
 - date: "Nov 2026"
   text: '<strong>Adhyay AI</strong> selected for the <strong>GENESIS Entrepreneur-in-Residence (EiR) programme</strong> of MeitY Startup Hub, Government of India, with a grant of <strong>₹10 lakh</strong>. Incubated at IIT Mandi Catalyst.'
 - date: "Oct 2026"
